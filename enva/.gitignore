@@ -1,0 +1,24 @@
+# created by virtualenv automatically
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+venv/
+enva/
+.venv/
+.enva/
+
+# IDEs
+.vscode/
+.idea/
+
+# Django stuff
+*.log
+db.sqlite3
+media/
+
